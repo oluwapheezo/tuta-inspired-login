@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuta-inspired Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Logo -->
+    <div class="logo-panel">
+        <div class="logo-content">
+
+            <svg class="logo-icon"
+                 viewBox="0 0 40 40"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <path d="M0 3 L29 3 L35 10 L7 10 Z"
+                      fill="#cbbfc0"/>
+
+                <path d="M0 14 L10 14 L3 39 L0 39 Z"
+                      fill="#cbbfc0"/>
+
+                <path d="M12 14 L40 14 L32 39 L5 39 Z"
+                      fill="#cbbfc0"/>
+
+            </svg>
+
+            <span class="logo-text">tuta</span>
+
+        </div>
+    </div>
+
+    <!-- Login Form -->
+    <main class="login-container">
+
+        <div class="login-card">
+
+            <form id="loginForm">
+
+                <div class="input-group">
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Email address"
+                        required
+                    >
+                </div>
+
+                <div class="input-group password-group">
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Password"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        id="togglePassword"
+                        aria-label="Show password"
+                    >
+                        <span id="eyeIcon">◉</span>
+                    </button>
+                </div>
+
+                <div class="remember-section">
+
+                    <label>
+                        <input type="checkbox" id="remember">
+                        Store password
+                    </label>
+
+                    <small>
+                        Only choose this option if you are using a private device.
+                    </small>
+
+                </div>
+
+                <button type="submit" class="login-button">
+                    Log in
+                </button>
+
+            </form>
+
+            <div class="extra-links">
+
+                <a href="#" id="signupLink">Sign up</a>
+
+                <button type="button" id="themeToggle">
+                    Switch color theme
+                </button>
+
+                <a href="#" id="recoveryLink">
+                    Lost account access
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
